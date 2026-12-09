@@ -5,6 +5,8 @@ import ProtectedRoute from './components/ProtectedRoute';
 import LoginPage from './pages/LoginPage';
 import SignupPage from './pages/SignupPage';
 import DashboardPage from './pages/DashboardPage';
+import TestPage from './pages/TestPage';
+import ResultPage from './pages/ResultPage';
 import AdminPage from './pages/AdminPage';
 
 export default function App() {
@@ -22,6 +24,22 @@ export default function App() {
                 element={
                   <ProtectedRoute>
                     <DashboardPage />
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/test/:attemptId"
+                element={
+                  <ProtectedRoute>
+                    <TestPage />
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/result/:attemptId"
+                element={
+                  <ProtectedRoute>
+                    <ResultPage />
                   </ProtectedRoute>
                 }
               />
